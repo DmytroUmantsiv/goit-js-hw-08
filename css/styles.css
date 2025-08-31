@@ -1,0 +1,28 @@
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 1124px;
+}
+
+.gallery-image {
+  width: 360px;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease, width 0.3s ease, height 0.3s ease;
+  transform-origin: center center;
+}
+
+.gallery-image:hover {
+  transform: scale(1.05);
+}
+
+.basicLightbox__placeholder img {
+  width: 1112px;
+  height: 640px;
+  object-fit: cover;
+}
